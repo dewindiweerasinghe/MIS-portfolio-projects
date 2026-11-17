@@ -1,0 +1,6 @@
+Test Case ID,Module,Scenario,Precondition,Steps,Test Data,Expected Result,Actual Result,Status,Priority
+TC-001,Login,Valid login,Account exists,Enter valid email and password; click Login,valid.user@example.com / Pass123!,Dashboard is displayed,,Not Run,High
+TC-002,Login,Invalid password,Account exists,Enter valid email and wrong password,valid.user@example.com / Wrong123,Error shown; user remains logged out,,Not Run,High
+TC-003,Login,Empty fields,Login page open,Leave fields blank and submit,Blank,Required-field messages shown,,Not Run,Medium
+TC-004,Orders,Create valid order,Staff logged in,Select product; enter quantity 2; save,Quantity=2,Order saved and total calculated,,Not Run,High
+TC-005,Orders,Zero quantity rejected,Staff logged in,Enter quantity 0 and save,Quantity=0,Validation shown; order not saved,,Not Run,High
